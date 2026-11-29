@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> If you spend too much time thinking about a thing, you&#39;ll never get it done. — *Bruce Lee*
+> Progress is limited by your ability to change your mind. — *Jack Butcher*
 
 ---
 
