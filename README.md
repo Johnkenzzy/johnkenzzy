@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Progress is limited by your ability to change your mind. — *Jack Butcher*
+> To the world you may be one person; but to one person you may be the world. — *Dr. Seuss*
 
 ---
 
