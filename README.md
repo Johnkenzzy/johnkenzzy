@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> To the world you may be one person; but to one person you may be the world. — *Dr. Seuss*
+> Repetition does not transform a lie into a truth. — *Franklin D. Roosevelt*
 
 ---
 
