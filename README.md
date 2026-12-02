@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Repetition does not transform a lie into a truth. — *Franklin D. Roosevelt*
+> If you change the way you look at things, the things you look at change. — *Wayne Dyer*
 
 ---
 
