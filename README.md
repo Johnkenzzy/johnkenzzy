@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> If you change the way you look at things, the things you look at change. — *Wayne Dyer*
+> Nature does not hurry, yet everything is accomplished. — *Lao Tzu*
 
 ---
 
