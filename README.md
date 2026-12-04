@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Nature does not hurry, yet everything is accomplished. — *Lao Tzu*
+> Most of us live our lives by accident - we live as it happens. Fulfilment comes when we live our lives on purpose. — *Simon Sinek*
 
 ---
 
