@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> It&#39;s not the size of the dog in the fight, it&#39;s the size of the fight in the dog. — *Mark Twain*
+> Do what is right, not what is easy, nor what is popular. — *Roy T. Bennett*
 
 ---
 
