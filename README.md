@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Do what is right, not what is easy, nor what is popular. — *Roy T. Bennett*
+> There is an essence of when you are fearless, you become more creative. — *Gurbaksh Chahal*
 
 ---
 
