@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> There is an essence of when you are fearless, you become more creative. — *Gurbaksh Chahal*
+> Before you can see the Light, you have to deal with the darkness. — *Dan Millman*
 
 ---
 
