@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Before you can see the Light, you have to deal with the darkness. — *Dan Millman*
+> One beam, no matter how big, cannot support an entire house on its own. — *Chinese Proverb*
 
 ---
 
