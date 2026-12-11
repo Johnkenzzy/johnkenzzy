@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> One beam, no matter how big, cannot support an entire house on its own. — *Chinese Proverb*
+> The goal is not to be perfect by the end, the goal is to be better today. — *Simon Sinek*
 
 ---
 
