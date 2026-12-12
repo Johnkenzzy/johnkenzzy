@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> The goal is not to be perfect by the end, the goal is to be better today. — *Simon Sinek*
+> Nothing is hopeless; we must hope for everything. — *Euripides*
 
 ---
 
