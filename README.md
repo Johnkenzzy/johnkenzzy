@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Nothing is hopeless; we must hope for everything. — *Euripides*
+> We can have more than we&#39;ve got because we can become more than we are. — *Jim Rohn*
 
 ---
 
