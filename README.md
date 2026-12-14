@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> We can have more than we&#39;ve got because we can become more than we are. — *Jim Rohn*
+> Believe in yourself. You are braver than you think, more talented than you know, and capable of more than you imagine. — *Roy T. Bennett*
 
 ---
 
