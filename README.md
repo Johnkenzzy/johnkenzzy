@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> A very little key will open a very heavy door. — *Charles Dickens*
+> A journey of a thousand miles begins with a single step. — *Lao Tzu*
 
 ---
 
