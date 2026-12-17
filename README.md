@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> A journey of a thousand miles begins with a single step. — *Lao Tzu*
+> Always turn a negative situation into a positive situation. — *Michael Jordan*
 
 ---
 
