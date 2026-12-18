@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Always turn a negative situation into a positive situation. — *Michael Jordan*
+> The trouble with most of us is that we&#39;d rather be ruined by praise than saved by criticism. — *Norman Vincent Peale*
 
 ---
 
