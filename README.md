@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> The trouble with most of us is that we&#39;d rather be ruined by praise than saved by criticism. — *Norman Vincent Peale*
+> Life is ten percent what you experience and ninety percent how you respond to it. — *Unknown*
 
 ---
 
