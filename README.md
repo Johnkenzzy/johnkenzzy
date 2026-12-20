@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Life is ten percent what you experience and ninety percent how you respond to it. — *Unknown*
+> Life is not a problem to be solved, but a reality to be experienced. — *Soren Kierkegaard*
 
 ---
 
