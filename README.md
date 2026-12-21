@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Life is not a problem to be solved, but a reality to be experienced. — *Soren Kierkegaard*
+> To arrive at the simplest truth requires years of contemplation. — *Isaac Newton*
 
 ---
 
