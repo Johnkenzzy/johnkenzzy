@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> To arrive at the simplest truth requires years of contemplation. — *Isaac Newton*
+> The moment you doubt whether you can fly, you cease for ever to be able to do it. — *James Matthew Barrie*
 
 ---
 
