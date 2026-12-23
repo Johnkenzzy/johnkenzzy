@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> The moment you doubt whether you can fly, you cease for ever to be able to do it. — *James Matthew Barrie*
+> Successful people appreciate where they have come from, but they don&#39;t let their past set the tone for their future. — *Steve Harvey*
 
 ---
 
