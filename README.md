@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Successful people appreciate where they have come from, but they don&#39;t let their past set the tone for their future. — *Steve Harvey*
+> Our deeds determine us, as much as we determine our deeds. — *George Eliot*
 
 ---
 
