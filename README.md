@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Our deeds determine us, as much as we determine our deeds. — *George Eliot*
+> Do every act of your life as if it were your last. — *Marcus Aurelius*
 
 ---
 
