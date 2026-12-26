@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Do every act of your life as if it were your last. — *Marcus Aurelius*
+> There are dark shadows on the earth, but its lights are stronger in the contrast. — *Charles Dickens*
 
 ---
 
