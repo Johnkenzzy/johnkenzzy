@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> There are dark shadows on the earth, but its lights are stronger in the contrast. — *Charles Dickens*
+> Inner peace is when you realize that, in the end, nothing matters. — *Maxime Lagace*
 
 ---
 
