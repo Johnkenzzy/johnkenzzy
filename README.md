@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Inner peace is when you realize that, in the end, nothing matters. — *Maxime Lagace*
+> We become brave by doing brave acts. — *Aristotle*
 
 ---
 
