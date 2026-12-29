@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> We become brave by doing brave acts. — *Aristotle*
+> If you want to know what God thinks about money just look at the people He gives it to. — *Alexander Pope*
 
 ---
 
