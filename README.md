@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> If you want to know what God thinks about money just look at the people He gives it to. — *Alexander Pope*
+> A Penny Saved is a Penny Earned — *Benjamin Franklin*
 
 ---
 
