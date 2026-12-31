@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> A Penny Saved is a Penny Earned — *Benjamin Franklin*
+> Avoiding danger is no safer in the long run than exposure. — *Helen Keller*
 
 ---
 
