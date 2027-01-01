@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> Avoiding danger is no safer in the long run than exposure. — *Helen Keller*
+> To be in harmony with the wholeness of things is not to have anxiety over imperfections. — *Dogen*
 
 ---
 
