@@ -161,7 +161,7 @@
 ---
 
 ## ✨ Quote of the Day
-> To be in harmony with the wholeness of things is not to have anxiety over imperfections. — *Dogen*
+> Doing what you love is the cornerstone of having abundance in your life. — *Wayne Dyer*
 
 ---
 
